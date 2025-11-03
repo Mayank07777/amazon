@@ -1,0 +1,1792 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    border: border-box;
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+body{
+    background-color: #ccc;
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/main.jpg);
+    height: 510px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: 50px rgba(255, 255, 255, 0.508);
+}
+.navbar{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/ama.png);
+    height: 50px;
+    width: 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-left: 5px;
+    border: 2px solid transparent;
+    margin-left: 10px;
+}
+.nav-logo:hover{
+    border: 2px solid white;
+}
+
+/* box 2 delivery to india */
+.address{
+    margin-left: 12px;
+    height: 40px;
+    width: 70px;
+    border: 2px solid transparent;
+    padding-top: 10px;
+}
+.address:hover{
+    border: 2px solid white;
+}
+.delivery{
+    color: #cccccc;
+    font-size: 12px;
+    padding-left: 17px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+}
+.india{
+    color: white;
+}
+i{
+    color: white;
+}
+
+/* box 3 text area*/
+.box3{
+    display: flex;
+    padding: 7px 10px 10px 7px;
+    margin-left: 12px;
+    margin-top: 7px;
+    position: relative;
+}
+select{
+    height: 40px;
+    background-color: #f3f3f3;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    text-align: center;
+}
+input{
+    width: 45rem;
+    height: 2.3rem;
+    font-size: 18px;
+    padding-left: 20px;
+}
+input:hover{
+    border: 2px solid orange;
+}
+button{
+    height: 2.65rem;
+    width: 45px;
+    background-color: rgb(220, 179, 32);
+     border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+/* box 4 flag and option */
+
+.box4{
+    display: flex;
+    align-items: center;
+    border: 2px solid transparent;
+}
+.box4:hover{
+    border: 2px solid white;
+}
+img{
+    height: 20px;
+    width: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: inline-block;
+    margin-top:15px ;
+}
+.text{
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    margin: 15px 2px 0px 5px;
+}
+
+.laguage{
+    background: transparent;
+    border: transparent;
+    color: white;
+    width: 15px;
+    height: 20px;
+    margin-top:15px ;
+    margin-left: 2px;
+}
+option{
+    color: black;
+}
+
+/* box 5*/
+.box5{
+    height: 40px;
+    margin-left: 12px;
+    border: 2px solid transparent;
+    padding: 5px 5px 5px 5px;
+}
+.box5:hover{
+    border: 2px solid white;
+}
+.first-text{
+    font-size: 13px;
+    color: #ffffff;
+    position: relative;
+    top: 7px;
+}
+.second-text{
+    color: #ffffff;
+    font-size: 15px;
+    position: relative;
+    top: 7px;
+    font-weight:600;
+
+}
+/* box 6*/
+
+.box6{
+    height: 40px;
+    margin-left: 12px;
+    border: 2px solid transparent;
+    padding: 5px 5px 5px 5px;
+}
+.box6:hover{
+    border: 2px solid white;
+}
+.return{
+     font-size: 13px;
+    color: #ffffff;
+    position: relative;
+    top: 7px;
+}
+.order{
+    color: #ffffff;
+    font-size: 15px;
+    position: relative;
+    top: 7px;
+    font-weight:600;
+}
+
+/* box7 cart*/
+
+.box7{
+    display: flex;
+    height: 40px;
+    margin-left: 12px;
+    border: 2px solid transparent;
+    align-items: center;
+    padding: 5px 5px 5px 5px;
+}
+.box7:hover{
+    border: 2px solid white;
+}
+#cart-icon{
+    font-size: 30px;
+}
+.cart{
+    color: white;
+    font-weight: 600;
+    position: relative;
+    top: 9px;
+    right: 4px;
+    font-size: 14px;
+}
+
+/* mini navber */
+
+.mini-navbar{
+    height: 40px;
+    background-color: #353939;
+    display: flex;
+    align-items: center;
+}
+.menu{
+    color: white;
+    border: 2px solid transparent;
+     padding: 5px 5px 5px 5px;
+     font-weight: 700;
+}
+.menu:hover{
+    border: 2px solid white;
+}
+.items{
+    display: flex;
+}
+a{
+    color: white;
+    text-decoration: none;
+    padding-left: 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 2px solid transparent;
+     padding: 5px 5px 5px 10px;
+}
+a:hover{
+    border: 2px solid white;
+}
+li{
+     list-style-type: none;
+}
+.mini-nav-img{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/panel.jpg);
+    height: 34px;
+    width: 400px;
+    position: relative;
+    left: 53px;
+    border: 2px solid transparent;
+}
+.mini-nav-img:hover{
+    border: 2px solid white;
+}
+
+/*main content*/
+
+.content{
+    height: 2550px;
+}
+.four-div{
+    height: 460px;
+    width: 1150px;
+    position: relative;
+    top: 250px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+/* four divs first div*/
+.div1{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.div1:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.div1-text{
+    font-size: 21px;
+    font-weight: 600;
+    position: relative;
+    top:7px;
+    left: 15px;
+}
+.div1image{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/div%201%20image.jpg);
+    background-repeat: no repeat;
+    background-size: cover;
+    height: 250px;
+    width: 300px;
+    position: relative;
+    top: 15px;
+}
+.div1-link{
+    position: relative;
+    top: 50px;
+    color: #2162A1;
+}
+.div1a{color: #2162A1;}
+
+/*div 2*/
+
+.div2{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.div2:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.div2-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.kitchen-essentials{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/mixi.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+
+/* div2 second div first row*/
+
+.home-decore{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/home%20deocre.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+/* div2 second div first row text*/
+.textdiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.Kitchentext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Hometext{
+    color: black;
+    position: relative;
+    top: 5px;
+    right: 85px;
+    font-size: 12px;
+}
+/* div 2 second row*/
+
+.furniture{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/furniture.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.home-improvement{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/home%20improvement.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+.flex-row2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.furnituretext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Homeimprovementtext{
+      color: black;
+    position: relative;
+    top: 5px;
+    right: 55px;
+    font-size: 12px;
+}
+.textdiv2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*div 3*/
+.div3{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.div3:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.div3-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row-div3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.washing{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/w-m.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.refrigrator{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/refri.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+/* div3 second div first row text*/
+.textdiv3{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.w-m{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.refri{
+    color: black;
+    position: relative;
+    top: 5px;
+    right: 100px;
+    font-size: 12px;
+}
+/* div 3 second row*/
+
+.air{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/ac.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.chiny{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/chimny.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+.flex-row-div-three{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.ac{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.chimny{
+      color: black;
+    position: relative;
+    top: 5px;
+    right: 109px;
+    font-size: 12px;
+}
+.textdivthree{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+/*div4*/
+
+.paneldiv{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    flex-direction: column;
+    position: relative;
+    left: 570px;
+    bottom: 60px;
+    width: 950px;
+    
+
+}
+.div4{
+    height: 150px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start;
+    position: relative;
+    bottom: 120px;
+    left: 275px;
+}
+.div4:hover{
+  box-shadow: 0px 0px 10px black;
+}
+.div4-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+#div4button{
+    height: 30px;
+    width: 300px;
+    border-radius: 30px;
+    border: none;
+    background-color: #ffd814;
+    position: relative;
+    top: 30px;
+    left: 25px;
+}
+.sponser{
+    height: 230px;
+    width: 300px;
+    background-color: white;
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start;
+    position: relative;
+    bottom: 100px;
+    left: 270px;
+    animation:sponseranimate 10s ease  infinite reverse;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@keyframes sponseranimate{
+    10%{
+        background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/sponsers.jpg);
+    }
+    30%{
+        background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/81b8c42d-7c0c-4b4c-9873-3bc31384468a.jpg);
+    }
+    50%{
+        background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/sponse.jpg);
+    }
+    70%{
+        background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/f6c487a0-276c-4c82-ae33-3c57d27a6a57.jpg);
+    }
+    100%{
+        background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/sponser.jpg);
+    }
+}
+
+/*slidebar1*/
+
+.slidebar{
+    height: 285px;
+    width: 96.8%;
+    background-color: white;
+    position: relative;
+    bottom: 135px;
+    margin: 0px 25px 25px 25px;
+    
+}
+
+.title{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+.titlea{
+    color:#2162A1;
+    margin-left: 435px;
+}
+
+.titleimgcontainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.imgtitle{
+    height: 200px;
+    width: 200px;
+}
+
+/*slidebar2*/
+
+.slidebar2{
+    height: 285px;
+    width: 96.8%;
+    background-color: white;
+    position: relative;
+    bottom: 135px;
+    margin: 0px 25px 25px 25px;
+    
+}
+
+.title2{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+.titlea2{
+    color:#2162A1;
+    margin-left: 465px;
+}
+
+.titleimgcontainer2{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.imgtitle2{
+    height: 200px;
+    width: 200px;
+}
+
+
+/*second panel*/
+.secondpanel{
+    height: 100px;
+    position: relative;
+    bottom: 160px;
+}
+.secondpanel{
+    height: 460px;
+    position: relative;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/*paneldiv1*/
+
+.paneldiv1{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.paneldiv1:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.paneldiv1-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.HD{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pndimg1.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+
+/* div2 second div first row*/
+
+.WW{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pndimg2.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+/* div2 second div first row text*/
+.textdiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.Kitchentext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Hometext{
+    color: black;
+    position: relative;
+    top: 5px;
+    right: 85px;
+    font-size: 12px;
+}
+/* div 2 second row*/
+
+.CP{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pndimg3.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.BP{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pndimg4.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+.flex-row2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.furnituretext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Homeimprovementtext{
+      color: black;
+    position: relative;
+    top: 5px;
+    right: 55px;
+    font-size: 12px;
+}
+.textdiv2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*div 3*/
+.div3{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.div3:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.div3-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row-div3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.washing{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/w-m.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.refrigrator{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/refri.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+
+/*paneldiv2*/
+
+.paneldiv2{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.paneldiv2:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.paneldiv2-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.CD{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd2img1.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+
+/* div2 second div first row*/
+
+.HE{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd2img2.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+/* div2 second div first row text*/
+.textdiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.Kitchentext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Hometext{
+    color: black;
+    position: relative;
+    top: 5px;
+    right: 85px;
+    font-size: 12px;
+}
+/* div 2 second row*/
+
+.DE{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd2img3.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.PS{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd2img4.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+.flex-row2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.furnituretext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Homeimprovementtext{
+      color: black;
+    position: relative;
+    top: 5px;
+    right: 55px;
+    font-size: 12px;
+}
+.textdiv2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*div 3*/
+.div3{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.div3:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.div3-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row-div3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.washing{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/w-m.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.refrigrator{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/refri.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+
+/*paneldiv3*/
+
+.paneldiv3{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.paneldiv3:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.paneldiv3-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.SF{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd3img1.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+
+/* div2 second div first row*/
+
+.AM{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd3img2.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+/* div2 second div first row text*/
+.textdiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.Kitchentext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Hometext{
+    color: black;
+    position: relative;
+    top: 5px;
+    right: 85px;
+    font-size: 12px;
+}
+/* div 2 second row*/
+
+.tool{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd3img3.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.GO{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd3img4.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+.flex-row2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.furnituretext{
+    color: black;
+    position: relative;
+    top: 5px;
+    border: transparent;
+    font-size: 12px;
+    text-decoration: none;
+}
+.Homeimprovementtext{
+      color: black;
+    position: relative;
+    top: 5px;
+    right: 55px;
+    font-size: 12px;
+}
+.textdiv2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*div 3*/
+.div3{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;;
+}
+.div3:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.div3-text{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 7px;
+    left: 10px;
+    width: 300px;
+}
+.flex-row-div3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.washing{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/w-m.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    left: 10px;
+    right: 5px;
+}
+.refrigrator{
+     background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/refri.jpg);
+    height: 100px;
+    width: 160px;
+    background-repeat: no-repeat;
+    background-size: cover;
+     position: relative;
+    top: 9px;
+    right: 10px;
+}
+
+/*paneldiv4*/
+
+.paneldiv4{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.paneldiv4:hover{
+    box-shadow: 0px 0px 10px black;
+}
+.paneldiv4-text{
+    font-size: 21px;
+    font-weight: 600;
+    position: relative;
+    top:7px;
+    left: 15px;
+}
+.pnd4image{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/pnd4img.jpg);
+    background-repeat: no repeat;
+    background-size: cover;
+    height: 250px;
+    width: 300px;
+    position: relative;
+    top: 15px;
+}
+.div1-link{
+    position: relative;
+    top: 50px;
+    color: #2162A1;
+}
+.div1a{color: #2162A1;}
+
+/*slidebar3*/
+
+.slidebar3{
+    height: 285px;
+    width: 96.8%;
+    background-color: white;
+    position: relative;
+    bottom: 160px;
+    margin: 0px 25px 25px 25px;
+    
+}
+
+.title3{
+    font-size: 21px;
+    font-weight: 700;
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+.titlea3{
+    color:#2162A1;
+    margin-left: 650px;
+}
+
+.titleimgcontainer3{
+    display: flex;
+    align-items: center;
+}
+.imgtitle31{
+   height: 200px;
+   width: 70px;
+   margin-left: 65px;
+}
+.imgtitle32{
+   height: 200px;
+   width: 84px;
+   margin-left: 65px;
+}
+.imgtitle33{
+   height: 200px;
+   width: 137px;
+   margin-left:65px ;
+}
+.imgtitle34{
+   height: 200px;
+   width: 84px;
+   margin-left: 65px;
+}
+.imgtitle35{
+   height: 200px;
+   width: 55px;
+   margin-left: 65px;
+}
+.imgtitle36{
+   height: 200px;
+   width: 67px;
+   margin-left: 65px;
+}
+.imgtitle37{
+   height: 200px;
+   width: 132px;
+   margin-left: 65px;
+}
+.imgtitle38{
+   height: 175px;
+   width: 270px;
+   margin-left: 65px;
+}
+
+/*sponserbar*/
+
+.sponsercontainer{
+    height: 250px;
+    width: 950px;
+    background-color: white;
+    position: relative;
+    bottom: 160px;
+    left: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.sponserimgcontainer{
+    height: 200px;
+    width: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ccc;
+}
+.sponserimg{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/sponser%20bar.jpg);
+    height: 180px;
+    width: 200px;
+    background-size: cover;
+}
+.sponsertext{
+    height: 200px;
+    width: 450px;
+    margin-left: 30px;
+ 
+}
+.stext{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.sstar{
+    margin-top: 5px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+#scolor{
+    color: #2162A1;
+}
+.snumber{
+    display: inline-block;
+}
+.sdiscount{
+    background-color: rgb(193, 41, 51);
+    color: white;
+    border: transparent;
+    border-radius: 0%;
+    font-weight: bold;
+    height: 25px;
+    width: 60px;
+}
+.sdiscountdiv{
+    margin-left: 13px;
+    margin-top: 5px;
+}
+.sdiscounttext{
+    color: rgb(193, 41, 51);;
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+}
+.rupees1{
+    font-size: 30px;
+    display: inline-block;
+}
+sup{
+    font-size: 12px;
+}
+.rupees2{
+    font-size: 15px;
+    text-decoration: line-through;
+    font-weight: 400;
+    display: inline-block;
+    position: relative;
+    bottom: 5px;
+}
+.prime{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/prime.png);
+    height: 25px;
+    width: 92px;
+    background-size: cover;
+    display: inline-block;
+}
+.shop{
+    display: block;
+    height: 30px;
+    width: 90px;
+    background-color: #e4ac1d;
+    border: transparent;
+    border-radius: 20px;
+}
+
+/*sing in form*/
+
+.whitediv{
+    height: 200px;
+    background-color: white;
+    position: relative;
+    bottom: 130px;
+}
+.whitedivborder{
+    height: 120px;
+    border: 2px solid rgba(128, 128, 128, 0.219);
+    position: relative;
+    top: 40px;
+    display: flex;
+    align-items: center;
+   
+}
+.singinform{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    left: 550px;
+}
+.txt{
+    font-size: 24px;
+    font-weight: bold;
+}
+.customer{
+    font-size: 11px;
+    display: inline-block;
+}
+.singa{
+    display: inline-block;
+    color: #2162A1;
+    position: relative;
+    right: 15px;
+    font-size: 11px;
+}
+.diva{
+    display: inline-block;
+}
+.singin{
+    background-color: #ffce12;
+    width: 250px;
+    height: 30px;
+    border: transparent;
+    border-radius: 20px;
+}
+
+/*footer*/
+
+.footermaindiv{
+    height: 800px;
+    background-color: #232f3e;
+}
+.footerpannel{
+    height: 50px;
+    background-color: #334255;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footerlists{
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.footerdiv1{
+    color: #dddddd;
+    margin-bottom: 150px;
+}
+.list1text{
+    width: 100px;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+.lifooter{
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/*footerlist2*/
+
+.footerdiv2{
+    color: #dddddd;
+    margin-bottom: 180px;
+    margin-left: -120px;
+}
+.list1text2{
+    width: 120px;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+.lifooter{
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/*footerlist3*/
+
+.footerdiv3{
+    color: #dddddd;
+    margin-bottom: 20px;
+     margin-left: -120px;
+}
+.list1text3{
+    width: 160px;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    margin-bottom: 15px;
+}
+.lifooter3{
+    font-size: 14px;
+    margin-top: 10px;
+    width: 190px;
+}
+
+/*footerlist4*/
+
+.footerdiv4{
+    color: #dddddd;
+    margin-bottom: 100px;
+    margin-left: -120px;
+}
+.list1text{
+    width: 90px;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+.lifooter4{
+    font-size: 14px;
+    margin-top: 10px;
+    width: 180px;
+}
+
+/*footerpadline*/
+
+.footerpaditem{
+    height: 100px;
+    border: 1px solid rgba(128, 128, 128, 0.219);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footerpaditemimg{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/Downloads/ama-removebg-preview.png);
+    height: 70px;
+    width: 130px;
+    background-size: cover;
+    position: relative;
+    right: 100px;
+}
+.footerpaditemlanguage{
+    height: 60px;
+    width: 100px;
+    border: 2px solide white;
+    position: relative;
+    right: 10px;
+    top: 10px;
+}
+.anchordiv{
+    width: 150px;
+    height: 30px;
+    border: 2px solid rgba(128, 128, 128, 0.541);
+    border-bottom-left-radius: 3px;
+    border-top-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border-top-right-radius: 3px;
+}
+.anchor{
+   position: relative;
+   bottom: 5px;
+   border: transparent;
+   color:#cccccc;
+   font-size: 13px;
+}
+.anchor:hover{
+    border: transparent;
+}
+.opt{
+    background-color: transparent;
+    position: relative;
+    bottom: 5px;
+    border: transparent;
+    color: white;
+}
+.opt:hover{
+    border: transparent;
+}
+
+/*itemimage*/
+
+.footerpaditemicon{
+    height: 60px;
+    width: 100px;
+    border: 2px solide white;
+    position: relative;
+    left: 50px;
+    top: 20px;
+
+}
+.imgdiv{
+     width: 100px;
+    height: 30px;
+    border: 2px solid rgba(128, 128, 128, 0.541);
+    border-bottom-left-radius: 3px;
+    border-top-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border-top-right-radius: 3px;
+    position: relative;
+    bottom: 10px;
+}
+.itemimage{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/india%20flag.png);
+    width: 18px;
+    height: 12px;
+    background-size:cover ;
+    display: inline-block;
+    position: relative;
+    top: 8px;
+    left: 10px;
+}
+.imgtxt{
+    display: inline-block; 
+    position: relative;
+    left: 15px;
+    top: 6px;
+    color: #cccccc;
+    font-size: 13px;
+}
+
+/* copyright */
+.footerdescitem{
+    background-color:#0f1111;
+    height: 250px;
+}
+.image{
+    background-image: url(file:///C:/Users/Anchal%20Tomar/OneDrive/AppData/Roaming/OneDrive/Desktop/amazon/ss.png);
+    height: 250px;
+    background-size: cover;
+}
+/* === Laptop / Desktop (default styles work) === */
+
+/* === Tablets (up to 1024px) === */
+@media (max-width: 1024px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    padding: 10px;
+  }
+
+  .box3 input {
+    width: 300px;
+  }
+
+  .mini-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+
+  .four-div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 10px;
+  }
+
+  .box1, .box2, .box4, .box5 {
+    display: none; 
+  }
+
+  .box3 {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+  }
+
+  .box3 input {
+    width: 70%;
+    height: 35px;
+  }
+
+  .mini-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+
+  .four-div {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box3 {
+    width: 100%;
+  }
+
+  .box3 input {
+    width: 80%;
+    font-size: 0.9rem;
+  }
+
+  .four-div {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  .mini-navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+  }
+
+  .slidebar, .four-div img {
+    width: 100%;
+    height: auto;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 20px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  h1, h2, h3 {
+    font-size: 1rem;
+  }
+
+  .box3 input {
+    width: 85%;
+  }
+
+  .mini-navbar {
+    font-size: 0.7rem;
+  }
+}
